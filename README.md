@@ -10,7 +10,7 @@
       <img src="https://skillicons.dev/icons?i=javascript,typescript,dart,bash" />
     </td>
     <td align="center" width="33%">
-      <img src="https://skillicons.dev/icons?i=svelte,react,flutter,wasm" />
+      <img src="https://skillicons.dev/icons?i=svelte,react,flutter,wasm,tailwind" />
     </td>
     <td align="center" width="33%">
       <img src="https://skillicons.dev/icons?i=linux,notion,git,ps,ai" />
