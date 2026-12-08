@@ -7,10 +7,10 @@
   </tr>
   <tr>
     <td align="center" width="33%">
-      <img src="https://skillicons.dev/icons?i=javascript,typescript,dart,wasm,bash" />
+      <img src="https://skillicons.dev/icons?i=javascript,typescript,dart,bash" />
     </td>
     <td align="center" width="33%">
-      <img src="https://skillicons.dev/icons?i=svelte,react,flutter" />
+      <img src="https://skillicons.dev/icons?i=svelte,react,flutter,wasm" />
     </td>
     <td align="center" width="33%">
       <img src="https://skillicons.dev/icons?i=linux,notion,git,ps,ai" />
