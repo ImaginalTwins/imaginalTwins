@@ -13,7 +13,7 @@
       <img src="https://skillicons.dev/icons?i=svelte,react,flutter" />
     </td>
     <td align="center" width="33%">
-      <img src="https://skillicons.dev/icons?i=linux,git,ps,ai" />
+      <img src="https://skillicons.dev/icons?i=linux,notion,git,ps,ai" />
     </td>
   </tr>
 </table>
